@@ -2878,9 +2878,18 @@ a {
   }
 
   .event-card-media {
-    width: 100%;
-    max-height: 290px;
+    width: min(216px, 58vw, 35svh);
+    height: auto;
+    max-height: none;
     aspect-ratio: 2 / 3;
+    margin: 16px auto 0;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: var(--shadow-paper);
+  }
+
+  .event-card-media img {
+    object-position: 50% 15%;
   }
 
   /* Mobile Guestbook & Gift Modal */
