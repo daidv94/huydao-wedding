@@ -1,0 +1,14 @@
+{
+  "name": "wedding-huydao-org",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": false,
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    {
+      "pattern": "wedding.huydao.org",
+      "custom_domain": true
+    }
+  ]
+}

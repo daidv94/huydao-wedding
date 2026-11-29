@@ -1,0 +1,14 @@
+wrangler.jsonc
+wrangler.toml
+deploy.sh
+README.md
+.assetsignore
+.DS_Store
+**/.DS_Store
+.git
+.gitignore
+.wrangler
+node_modules
+.env
+.env.*
+*.log
