@@ -5,7 +5,7 @@ window.WEDDING_DATA = {
     "pageTitle": "Quốc Huy & Thạch Thảo — Thiệp Cưới Online",
     "shareDescription": "Trân trọng kính mời bạn tới chung vui cùng Quốc Huy & Thạch Thảo trong ngày trọng đại 12 – 13.12.2026.",
     "ogImage": "assets/photos/full/DSC05770.jpg",
-    "webhookUrl": ""
+    "webhookUrl": "https://script.google.com/macros/s/AKfycbxYIP_X_Sd4apXgm-LE_3AXA3Y91XZCL1EhuMwnmpTprJ23BkeRIczgUXw1f8SOFpBu/exec"
   },
   "general": {
     "groomName": "Quốc Huy",
