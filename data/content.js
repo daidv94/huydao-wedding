@@ -4,8 +4,8 @@ window.WEDDING_DATA = {
   "meta": {
     "pageTitle": "Quốc Huy & Thạch Thảo — Thiệp Cưới Online",
     "shareDescription": "Trân trọng kính mời bạn tới chung vui cùng Quốc Huy & Thạch Thảo trong ngày trọng đại 12 – 13.12.2026.",
-    "ogImage": "assets/photos/full/DSC06866.jpg",
-    "webhookUrl": "https://script.google.com/macros/s/AKfycbxSX6SLRu9XmEJMIOR-6WyGh5RuNCv73uat1VcRs2p6k9MH6FfuDZ_dIy4-KJs5RJPKQw/exec"
+    "ogImage": "assets/photos/full/DSC05770.jpg",
+    "webhookUrl": ""
   },
   "general": {
     "groomName": "Quốc Huy",
@@ -28,7 +28,7 @@ window.WEDDING_DATA = {
       "title": "Nhà Gái",
       "father": "Ông Nguyễn Quang Tháp",
       "mother": "Bà Nguyễn Thị Khuy",
-      "location": "Bãi Cháy, Quảng Ninh"
+      "location": "Hạ Long, Quảng Ninh"
     }
   },
   "couple": {
@@ -36,43 +36,43 @@ window.WEDDING_DATA = {
       "name": "Quốc Huy",
       "role": "Chú rể",
       "bio": "Chàng trai Hưng Yên điềm đạm, chân thành và luôn dành trọn sự ấm áp cho gia đình. Với Quốc Huy, hạnh phúc giản dị là được cùng người thương đi qua từng mùa bình yên phía trước.",
-      "photo": "assets/photos/thumb/DSC07719.jpg",
-      "photoFull": "assets/photos/full/DSC07719.jpg"
+      "photo": "assets/photos/thumb/DSC05792.jpg",
+      "photoFull": "assets/photos/full/DSC05792.jpg"
     },
     "bride": {
       "name": "Thạch Thảo",
       "role": "Cô dâu",
-      "bio": "Cô gái dịu dàng đến từ phố biển Bãi Cháy – Quảng Ninh, mang nét ấm áp trong nụ cười và sự tinh tế trong từng khoảnh khắc nhỏ. Thạch Thảo tin rằng mọi chuyến đi đều trở nên trọn vẹn hơn khi có người đồng hành đúng nhịp.",
-      "photo": "assets/photos/thumb/DSC05702.jpg",
-      "photoFull": "assets/photos/full/DSC05702.jpg"
+      "bio": "Cô gái dịu dàng đến từ phố biển Hạ Long – Quảng Ninh, mang nét ấm áp trong nụ cười và sự tinh tế trong từng khoảnh khắc nhỏ. Thạch Thảo tin rằng mọi chuyến đi đều trở nên trọn vẹn hơn khi có người đồng hành đúng nhịp.",
+      "photo": "assets/photos/thumb/DSC05721.jpg",
+      "photoFull": "assets/photos/full/DSC05721.jpg"
     }
   },
   "heroPhotos": [
     {
-      "id": "DSC06866",
-      "thumb": "assets/photos/thumb/DSC06866.jpg",
-      "full": "assets/photos/full/DSC06866.jpg"
+      "id": "DSC05770",
+      "thumb": "assets/photos/thumb/DSC05770.jpg",
+      "full": "assets/photos/full/DSC05770.jpg"
     },
     {
-      "id": "DSC06481",
-      "thumb": "assets/photos/thumb/DSC06481.jpg",
-      "full": "assets/photos/full/DSC06481.jpg"
+      "id": "DSC06518",
+      "thumb": "assets/photos/thumb/DSC06518.jpg",
+      "full": "assets/photos/full/DSC06518.jpg"
     },
     {
-      "id": "DSC05851",
-      "thumb": "assets/photos/thumb/DSC05851.jpg",
-      "full": "assets/photos/full/DSC05851.jpg"
+      "id": "DSC07067",
+      "thumb": "assets/photos/thumb/DSC07067.jpg",
+      "full": "assets/photos/full/DSC07067.jpg"
     },
     {
-      "id": "DSC07742",
-      "thumb": "assets/photos/thumb/DSC07742.jpg",
-      "full": "assets/photos/full/DSC07742.jpg"
+      "id": "DSC06741",
+      "thumb": "assets/photos/thumb/DSC06741.jpg",
+      "full": "assets/photos/full/DSC06741.jpg"
     }
   ],
   "footerPhoto": {
-    "id": "DSC07560",
-    "thumb": "assets/photos/thumb/DSC07560.jpg",
-    "full": "assets/photos/full/DSC07560.jpg"
+    "id": "DSC06814",
+    "thumb": "assets/photos/thumb/DSC06814.jpg",
+    "full": "assets/photos/full/DSC06814.jpg"
   },
   "stories": [
     {
@@ -80,8 +80,8 @@ window.WEDDING_DATA = {
       "date": "Khởi đầu",
       "title": "Lần đầu gặp gỡ",
       "text": "Từ một lần gặp gỡ tình cờ nhưng đầy duyên nợ, hai con người ở hai vùng đất khác nhau đã dần tìm thấy sự đồng điệu trong từng câu chuyện nhỏ mỗi ngày.",
-      "photo": "assets/photos/thumb/DSC06372.jpg",
-      "photoFull": "assets/photos/full/DSC06372.jpg"
+      "photo": "assets/photos/thumb/DSC05851.jpg",
+      "photoFull": "assets/photos/full/DSC05851.jpg"
     },
     {
       "id": "story-2",
@@ -104,8 +104,8 @@ window.WEDDING_DATA = {
       "date": "Tháng 12, 2026",
       "title": "Về chung một nhà",
       "text": "Sau hành trình yêu thương và chờ đợi, ngày 12 – 13 tháng 12 năm 2026 chính thức mở ra chương mới rạng rỡ của Quốc Huy & Thạch Thảo bên sự chúc phúc của hai gia đình.",
-      "photo": "assets/photos/thumb/DSC06866.jpg",
-      "photoFull": "assets/photos/full/DSC06866.jpg"
+      "photo": "assets/photos/thumb/DSC06372.jpg",
+      "photoFull": "assets/photos/full/DSC06372.jpg"
     }
   ],
   "albumTabs": [
@@ -565,8 +565,8 @@ window.WEDDING_DATA = {
       "venue": "Tư gia Nhà trai",
       "address": "Nhà văn hoá thôn Phán Thuỷ - Xã Hiệp Cường - Tỉnh Hưng Yên",
       "mapUrl": "https://www.google.com/maps/place/Nh%C3%A0+V%C4%83n+H%C3%B3a+Th%C3%B4n+Ph%C3%A1n+Th%E1%BB%A7y/@20.7488589,106.0350618,21z/data=!4m6!3m5!1s0x3135b9e138695b09:0xd72be357729b6bb5!8m2!3d20.7489098!4d106.0351147!16s%2Fg%2F11nn14whly?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
-      "photo": "assets/photos/thumb/DSC06067.jpg",
-      "photoFull": "assets/photos/full/DSC06067.jpg"
+      "photo": "assets/photos/thumb/DSC06073.jpg",
+      "photoFull": "assets/photos/full/DSC06073.jpg"
     },
     {
       "id": "event-3",
@@ -646,6 +646,10 @@ window.WEDDING_DATA = {
     "tracks": [
       {
         "src": "assets/music/track_01.mp3",
+        "fileName": "Everytime We Touch.mp3"
+      },
+      {
+        "src": "assets/music/track_02.mp3",
         "fileName": "Marry You.mp3"
       }
     ],
