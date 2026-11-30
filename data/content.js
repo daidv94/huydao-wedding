@@ -59,20 +59,20 @@ window.WEDDING_DATA = {
       "full": "assets/photos/full/DSC06518.jpg"
     },
     {
-      "id": "DSC07067",
-      "thumb": "assets/photos/thumb/DSC07067.jpg",
-      "full": "assets/photos/full/DSC07067.jpg"
+      "id": "DSC05822",
+      "thumb": "assets/photos/thumb/DSC05822.jpg",
+      "full": "assets/photos/full/DSC05822.jpg"
     },
     {
-      "id": "DSC06741",
-      "thumb": "assets/photos/thumb/DSC06741.jpg",
-      "full": "assets/photos/full/DSC06741.jpg"
+      "id": "DSC06814",
+      "thumb": "assets/photos/thumb/DSC06814.jpg",
+      "full": "assets/photos/full/DSC06814.jpg"
     }
   ],
   "footerPhoto": {
-    "id": "DSC06814",
-    "thumb": "assets/photos/thumb/DSC06814.jpg",
-    "full": "assets/photos/full/DSC06814.jpg"
+    "id": "DSC07560",
+    "thumb": "assets/photos/thumb/DSC07560.jpg",
+    "full": "assets/photos/full/DSC07560.jpg"
   },
   "stories": [
     {
