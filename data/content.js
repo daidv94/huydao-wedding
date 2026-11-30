@@ -564,7 +564,7 @@ window.WEDDING_DATA = {
       "lunarDate": "Tức ngày 04 tháng 11 năm Bính Ngọ",
       "venue": "Tư gia Nhà trai",
       "address": "Nhà văn hoá thôn Phán Thuỷ - Xã Hiệp Cường - Tỉnh Hưng Yên",
-      "mapUrl": "https://www.google.com/maps/place/Nh%C3%A0+V%C4%83n+H%C3%B3a+Th%C3%B4n+Ph%C3%A1n+Th%E1%BB%A7y/@20.7488589,106.0350618,21z/data=!4m6!3m5!1s0x3135b9e138695b09:0xd72be357729b6bb5!8m2!3d20.7489098!4d106.0351147!16s%2Fg%2F11nn14whly?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "mapUrl": "https://maps.app.goo.gl/PCCCFPGcjXdCvQPG6",
       "photo": "assets/photos/thumb/DSC06073.jpg",
       "photoFull": "assets/photos/full/DSC06073.jpg"
     },
@@ -579,7 +579,7 @@ window.WEDDING_DATA = {
       "lunarDate": "Tức ngày 05 tháng 11 năm Bính Ngọ",
       "venue": "Tư gia Nhà trai",
       "address": "Nhà văn hoá thôn Phán Thuỷ - Xã Hiệp Cường - Tỉnh Hưng Yên",
-      "mapUrl": "https://www.google.com/maps/place/Nh%C3%A0+V%C4%83n+H%C3%B3a+Th%C3%B4n+Ph%C3%A1n+Th%E1%BB%A7y/@20.7488589,106.0350618,21z/data=!4m6!3m5!1s0x3135b9e138695b09:0xd72be357729b6bb5!8m2!3d20.7489098!4d106.0351147!16s%2Fg%2F11nn14whly?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "mapUrl": "https://maps.app.goo.gl/PCCCFPGcjXdCvQPG6",
       "photo": "assets/photos/thumb/DSC07193.jpg",
       "photoFull": "assets/photos/full/DSC07193.jpg"
     }
